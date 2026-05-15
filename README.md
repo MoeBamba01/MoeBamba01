@@ -11,7 +11,7 @@
 
 - 🤝 I’m looking for help with **Mobile Developement**
 
-- 👨‍💻 All of my projects are available at [Moebamba.xyz](Moebamba.xyz)
+- 👨‍💻 All of my projects are available at [Moebamba.xyz](Moebamba.tech)
 
 - 💬 Ask me about **React, NextJs, Python**
 
