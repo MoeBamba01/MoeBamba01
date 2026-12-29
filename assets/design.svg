@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 170" width="430" height="170">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 150" width="440" height="150">
 <title>MB-Minimalistic</title>
-<rect width="430" height="170" rx="12" fill="#ffc5ab"/>
-<g transform="translate(256 0)"><ellipse cx="91" cy="85" rx="28" ry="64" transform="rotate(0 91 85)" fill="#f67861" stroke="#5b1e27" stroke-width="2"/><ellipse cx="91" cy="85" rx="28" ry="64" transform="rotate(30 91 85)" fill="#f67861" stroke="#5b1e27" stroke-width="2"/><ellipse cx="91" cy="85" rx="28" ry="64" transform="rotate(60 91 85)" fill="#f67861" stroke="#5b1e27" stroke-width="2"/><ellipse cx="91" cy="85" rx="28" ry="64" transform="rotate(90 91 85)" fill="#f67861" stroke="#5b1e27" stroke-width="2"/><ellipse cx="91" cy="85" rx="28" ry="64" transform="rotate(120 91 85)" fill="#f67861" stroke="#5b1e27" stroke-width="2"/><ellipse cx="91" cy="85" rx="28" ry="64" transform="rotate(150 91 85)" fill="#f67861" stroke="#5b1e27" stroke-width="2"/><circle cx="91" cy="85" r="17" fill="#ffdda6" stroke="#5b1e27" stroke-width="2"/></g>
+<rect width="432" height="150" rx="12" fill="#ffc5ab"/>
+<g transform="translate(274 4) scale(.84)"><ellipse cx="91" cy="85" rx="28" ry="64" transform="rotate(0 91 85)" fill="#f67861" stroke="#5b1e27" stroke-width="2"/><ellipse cx="91" cy="85" rx="28" ry="64" transform="rotate(30 91 85)" fill="#f67861" stroke="#5b1e27" stroke-width="2"/><ellipse cx="91" cy="85" rx="28" ry="64" transform="rotate(60 91 85)" fill="#f67861" stroke="#5b1e27" stroke-width="2"/><ellipse cx="91" cy="85" rx="28" ry="64" transform="rotate(90 91 85)" fill="#f67861" stroke="#5b1e27" stroke-width="2"/><ellipse cx="91" cy="85" rx="28" ry="64" transform="rotate(120 91 85)" fill="#f67861" stroke="#5b1e27" stroke-width="2"/><ellipse cx="91" cy="85" rx="28" ry="64" transform="rotate(150 91 85)" fill="#f67861" stroke="#5b1e27" stroke-width="2"/><circle cx="91" cy="85" r="17" fill="#ffdda6" stroke="#5b1e27" stroke-width="2"/></g>
 <g fill="#531c21" font-family="Lato, Arial, sans-serif">
-<text x="24" y="40" font-family="monospace" font-size="13" letter-spacing="1">02   &#160; DESIGN</text>
-<text x="24" y="81" font-weight="900" font-size="26" letter-spacing="-0.7">MB-Minimalistic</text>
+<text x="24" y="32" font-family="monospace" font-size="13" letter-spacing="1">02   &#160; DESIGN</text>
+<text x="24" y="66" font-weight="900" font-size="24" letter-spacing="-0.7">MB-Minimalistic</text>
 <g font-size="16">
-<text x="24" y="115">A Claude Code skill</text>
-<text x="24" y="139">in English and French.</text>
+<text x="24" y="98">A Claude Code skill</text>
+<text x="24" y="121">in English and French.</text>
 </g></g></svg>
