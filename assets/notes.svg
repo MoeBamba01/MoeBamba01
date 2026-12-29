@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 170" width="430" height="170">
+<title>Notes App</title>
+<rect width="430" height="170" rx="12" fill="#9ae6cf"/>
+<g transform="translate(265 0)"><g transform="rotate(10 78 88)" stroke="#093d36" stroke-width="2.4" stroke-linejoin="round"><rect x="27" y="36" width="101" height="113" rx="10" fill="#0c6154"/><rect x="23" y="30" width="101" height="113" rx="10" fill="#fff6cb"/><path d="M24 57h99" fill="none"/><path d="M39 22v17m23-17v17m23-17v17m23-17v17" stroke-width="6" stroke-linecap="round"/><path d="M40 77h60M40 94h42m-42 17h31" fill="none" stroke-width="4" stroke-linecap="round" stroke="#257461"/><g transform="rotate(28 113 95)"><path d="M104 49h18v76l-9 18-9-18z" fill="#42c797"/><path d="M104 49v-9q0-5 5-5h8q5 0 5 5v9z" fill="#fb937b"/><path d="M104 125h18l-9 18z" fill="#fff6cb"/><path d="M113 51v72" stroke="#12594a"/></g></g></g>
+<g fill="#073f36" font-family="Lato, Arial, sans-serif">
+<text x="24" y="40" font-family="monospace" font-size="13" letter-spacing="1">03   &#160; MERN</text>
+<text x="24" y="81" font-weight="900" font-size="26" letter-spacing="-0.7">Notes App</text>
+<g font-size="16">
+<text x="24" y="115">Tag and pin notes.</text>
+<text x="24" y="139">Search by title.</text>
+</g></g></svg>
